@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>피펫에이드 | Thermo Scientific™ S1 Pipet Filler</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <div class="window">
+    <header class="site-header">
+      <div class="brand">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <a href="#top">피펫에이드</a>
+      </div>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#overview">제품 소개</a>
+        <a href="#features">주요 기능</a>
+        <a href="#guide">사용 방법</a>
+      </nav>
+      <form id="search" role="search">
+        <input id="keyword" type="search" placeholder="예: 배터리, 사용법" aria-label="제품 정보 검색" autocomplete="off" required>
+        <button type="submit">검색</button>
+      </form>
+      <p id="search-status" role="status"></p>
+    </header>
+
+    <main>
+      <!-- 메인 제목, 소개 문구와 제품 사진 -->
+      <section class="hero" id="overview" tabindex="-1" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="model">Thermo Scientific™ S1 Pipet Filler</p>
+          <h1 id="hero-title">전자 피펫에이드</h1>
+          <p class="summary">플라스틱/유리 피펫을 연결해 배지나 시약을 흡입하고 목표만큼 분주하는 충전식 실험 장비입니다.</p>
+          <div class="actions">
+            <a class="button primary" href="#practice">직접 체험하기 ↗</a>
+            <a class="button secondary" href="#guide">사용 방법 보기</a>
+          </div>
+        </div>
+        <figure class="gallery">
+          <div class="gallery-viewport">
+            <img id="product-image" src="images/s1-white.jpg" alt="Thermo Scientific S1 피펫에이드 흰색 모델">
+          </div>
+          <figcaption>
+            <span id="product-caption">화이트 · 9501</span>
+            <div class="swatches" aria-label="제품 색상">
+              <button class="swatch white" type="button" data-model="white" aria-label="화이트 모델" aria-pressed="true"></button>
+              <button class="swatch blue" type="button" data-model="blue" aria-label="블루 모델" aria-pressed="false"></button>
+              <button class="swatch green" type="button" data-model="green" aria-label="그린 모델" aria-pressed="false"></button>
+              <button class="swatch red" type="button" data-model="red" aria-label="레드 모델" aria-pressed="false"></button>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- 피펫에이드 소개 문구 -->
+      <section class="intro-card" id="about" tabindex="-1" aria-labelledby="about-title">
+        <h2 id="about-title">피펫에이드란?</h2>
+        <p>피펫 에이드는 유리나 플라스틱 피펫을 끼워 버튼 조작만으로 액체를 쉽고 빠르게 흡입·분주할 수 있게 돕는 실험실 보조 기기입니다. 입으로 빨아들이는 위험을 없애고 밀리리터(mL) 단위의 용액을 정확하고 편리하게 옮기는 데 필수적으로 사용됩니다.</p>
+      </section>
+
+      <!-- 기능 카드: 숫자, 항목명, 한 줄 설명 -->
+      <section class="section" id="features" tabindex="-1">
+        <h2>주요 기능</h2>
+        <div class="features">
+          <article>
+            <p class="metric">1–100 <small>mL</small></p>
+            <h3>피펫 호환 범위</h3>
+            <p>유리나 플라스틱 재질의 다양한 세로로지컬 피펫을 폭넓게 연결해 쓸 수 있어요.</p>
+          </article>
+          <article class="accent-card">
+            <p class="metric">각 8 <small>단계</small></p>
+            <h3>흡입 및 분주 속도</h3>
+            <p>작업에 맞게 속도를 세밀하게 조절하고, LCD 화면으로 설정값을 바로 확인할 수 있어요.</p>
+          </article>
+          <article>
+            <p class="metric">최대 15<small>시간</small></p>
+            <h3>무선 연속 작동</h3>
+            <p>한 번 충전으로 넉넉하게 사용하고, LCD 화면에서 배터리 잔량도 쉽게 확인할 수 있어요.</p>
+          </article>
+        </div>
+        <p class="spec-line">0.45 µm 표준 에어 필터 · 충전식 리튬이온 배터리</p>
+      </section>
+
+      <!-- 구성 카드 사진, 설명 및 출처 -->
+      <section class="section" id="structure" tabindex="-1" aria-labelledby="structure-title">
+        <h2 id="structure-title">구성</h2>
+        <div class="structure-grid">
+          <article class="photo-card">
+            <button class="photo-preview" type="button" aria-label="피펫에이드 구성 사진 컬러 보기" aria-pressed="false">
+              <img src="images/components.jpg" alt="피펫에이드 본체와 세롤로지컬 피펫" loading="lazy">
+            </button>
+            <div class="photo-copy">
+              <h3>장비 구성</h3>
+              <p>본체에 전동 펌프와 트리거, LCD 창이 있고, 아래쪽 홀더에 피펫을 간편하게 끼워 사용해요.</p>
+              <!-- 사진: Bobby Cohn, CC0, 축소본. https://commons.wikimedia.org/wiki/File:Pipetter_and_serological_pipette.jpg -->
+            </div>
+          </article>
+          <article class="photo-card">
+            <button class="photo-preview" type="button" aria-label="피펫 눈금 사진 컬러 보기" aria-pressed="false">
+              <img src="images/principle.jpg" alt="세롤로지컬 피펫에 표시된 눈금" loading="lazy">
+            </button>
+            <div class="photo-copy">
+              <h3>작동 원리</h3>
+              <p>펌프로 공기를 빼내면 액체가 올라오고, 내보낼 때는 공기 압력이나 중력을 이용해 액체를 부드럽게 떨어뜨려요.</p>
+              <!-- 사진: Paweena.S, CC BY-SA 4.0. 화면에서 흑백 필터 적용.
+                   https://commons.wikimedia.org/wiki/File:Serological_pipette_and_accuracy_level.jpg
+                   https://creativecommons.org/licenses/by-sa/4.0/ -->
+            </div>
+          </article>
+          <article class="photo-card">
+            <button class="photo-preview" type="button" aria-label="배지 분주 사진 컬러 보기" aria-pressed="false">
+              <img src="images/use.jpg" alt="실험실에서 피펫으로 플라스크에 배지를 옮기는 모습" loading="lazy">
+            </button>
+            <div class="photo-copy">
+              <h3>주요 용도</h3>
+              <p>세포배양용 배지나 시약을 옮기거나, 여러 용기에 필요한 양만큼 정확하게 나눌 때 주로 써요.</p>
+              <!-- 사진: 미국 국립암연구소, 퍼블릭 도메인, 축소본. https://commons.wikimedia.org/wiki/File:Pipetting_culture_media.jpg -->
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 사용 순서와 제조사 영상 -->
+      <section class="section" id="guide" tabindex="-1">
+        <h2>사용 방법</h2>
+        <div class="guide-grid">
+          <ol class="steps">
+            <li><div><strong>연결</strong><span>사용할 세로로지컬 피펫을 아래쪽 홀더에 단단히 끼워주세요.</span></div></li>
+            <li><div><strong>흡입</strong><span>위쪽 트리거를 눌러 원하는 눈금까지 액체를 천천히 끌어올려요.</span></div></li>
+            <li><div><strong>분주</strong><span>아래쪽 트리거를 눌러 옮길 용기에 액체를 목표만큼 분주해요.</span></div></li>
+          </ol>
+          <div class="video-card">
+            <iframe title="Thermo Scientific S1 피펫에이드 공식 소개 영상" src="https://players.brightcove.net/665001591001/v0Qy0b3KA_default/index.html?videoId=1256853316001" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=NQkOOP9t8e0">제조사 영상 새 페이지에서 보기 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 체험의 목표와 눈금 단위는 script.js에서 설정 -->
+      <section class="section practice" id="practice" tabindex="-1">
+        <div class="practice-heading">
+          <h2>직접 체험하기</h2>
+          <p>피펫에 액체를 채운 뒤, 목표량만큼 받는 용기로 옮겨 보세요.</p>
+        </div>
+        <div class="sim">
+          <div class="visuals">
+            <div class="vessel">
+              <div class="tube" aria-hidden="true"><div id="pipet-fill" class="fluid"></div></div>
+              <strong>피펫</strong><span id="pipet-value">0칸</span>
+            </div>
+            <div class="vessel">
+              <div class="cup" aria-hidden="true"><div id="cup-fill" class="fluid"></div></div>
+              <strong>받는 용기</strong><span id="cup-value">0칸</span>
+            </div>
+          </div>
+          <div class="sim-controls">
+            <label for="target">목표 눈금</label>
+            <select id="target">
+              <option value="2">2칸</option>
+              <option value="4" selected>4칸</option>
+              <option value="7">7칸</option>
+            </select>
+            <label for="speed">한 번에 옮길 양</label>
+            <select id="speed">
+              <option value="1">1칸씩</option>
+              <option value="2">2칸씩</option>
+            </select>
+            <div class="actions">
+              <button type="button" class="button primary" id="aspirate">↑ 흡입</button>
+              <button type="button" class="button secondary" id="dispense">↓ 분주</button>
+              <button type="button" class="button secondary" id="reset">다시 시작</button>
+            </div>
+            <p id="sim-status" role="status">흡입 버튼을 눌러 시작하세요.</p>
+            <p class="sim-note">칸은 체험용 단위입니다. 피펫에는 한 번에 최대 5칸을 담을 수 있습니다.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>2026 웹코딩 기초 과제 · 전자 피펫에이드 소개</span>
+      <!-- 과제 작성자 이름과 학과 수정 -->
+      <span>백신생명공학과 20230540 김수현</span>
+      <!-- 제품 정보 및 사진 출처
+        BRIC: https://www.ibric.org/bric/biomarket/product.do?mode=view&articleNo=9467519
+        제조사: https://www.thermofisher.com/order/catalog/product/9501
+        모델별 사진: https://www.thermofisher.com/order/catalog/product/9521
+        https://www.thermofisher.com/order/catalog/product/9531
+        https://www.thermofisher.com/order/catalog/product/9541
+        사용설명서: https://documents.thermofisher.com/TFS-Assets/LCD/manuals/S1-Pipet-Filler-1508880-User-Manual.pdf
+      -->
+    </footer>
+  </div>
+</body>
+</html>
